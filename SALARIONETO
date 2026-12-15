@@ -1,0 +1,18 @@
+def main() -> None:
+    salario_bruto = float(input("Ingresa el salario bruto mensual: "))
+    porcentaje_impuestos = float(input("Ingresa el porcentaje de impuestos (%): "))
+    deducciones_adicionales = float(input("Ingresa las deducciones adicionales: "))
+
+    if salario_bruto < 0 or porcentaje_impuestos < 0 or deducciones_adicionales < 0:
+        print("Error: los valores no pueden ser negativos.")
+        return
+
+    impuesto = salario_bruto * (porcentaje_impuestos / 100)
+    salario_neto = salario_bruto - impuesto - deducciones_adicionales
+
+    print(f"Impuesto retenido: {impuesto:.2f}")
+    print(f"Salario neto: {salario_neto:.2f}")
+
+
+if __name__ == "__main__":
+    main()

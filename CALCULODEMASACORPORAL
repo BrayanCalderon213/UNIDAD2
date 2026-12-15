@@ -1,0 +1,14 @@
+def main() -> None:
+    peso = float(input("Ingresa tu peso en kilogramos (kg): "))
+    altura = float(input("Ingresa tu altura en metros (m): "))
+
+    if peso <= 0 or altura <= 0:
+        print("Error: el peso y la altura deben ser mayores que cero.")
+        return
+
+    imc = peso / (altura * altura)
+    print(f"Tu Índice de Masa Corporal (IMC) es: {imc:.2f}")
+
+
+if __name__ == "__main__":
+    main()

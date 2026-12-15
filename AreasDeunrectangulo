@@ -1,0 +1,14 @@
+def main() -> None:
+    base = float(input("Ingresa la base del rectángulo: "))
+    altura = float(input("Ingresa la altura del rectángulo: "))
+
+    if base <= 0 or altura <= 0:
+        print("Error: la base y la altura deben ser mayores que cero.")
+        return
+
+    area = base * altura
+    print(f"El área del rectángulo es: {area:.2f}")
+
+
+if __name__ == "__main__":
+    main()
